@@ -1,5 +1,5 @@
 ```html
--
+- Hemos añadido el carrousel y las imagenes con el título y el texto
 <!DOCTYPE html>
 <html lang="es">
 <head>
