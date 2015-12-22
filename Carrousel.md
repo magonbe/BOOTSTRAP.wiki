@@ -1,3 +1,5 @@
+
+-Código html-
 ```html
 
 
@@ -65,6 +67,7 @@
 
 </div>
 ```
+-CódigoCSS-
 ```css
 .carousel-caption{
 	z-index: 10;
@@ -88,6 +91,7 @@
 	padding: 100px 15px;
 }
 ```
+-Código java script-
 ```js
 <script>
 $(function (){
