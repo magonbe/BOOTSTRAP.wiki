@@ -88,7 +88,7 @@
 	padding: 100px 15px;
 }
 ```
-js```
+```js
 <script>
 $(function (){
 	$('.carousel').carousel({
